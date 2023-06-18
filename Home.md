@@ -1,5 +1,7 @@
 ### Welcome to the `pixi` wiki!
 
+![Banner](https://github.com/foxnne/pixi/assets/49629865/31aada4b-0444-4efc-aeed-87da7a52daff)
+
 `pixi` is an open-source cross-platform pixel art editor.
 
 The workflow provided by `pixi` targets artists who double as developers, or artists who enjoy an organized workflow that speeds up the process of getting artwork from the editor and into the game.
