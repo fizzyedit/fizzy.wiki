@@ -54,19 +54,36 @@ Users of VSCode should find many similarities between the interface layout and t
 
 Upon choosing a root folder for a `project`, which can be any folder, the file explorer pane will display the tree of files starting at the root. 
 
+**If you wish to follow along with this guide, click `Open Folder` and navigate to the directory you cloned Pixi and to the following folder: `.../pixi/assets/src`. Pixi uses its own workflow for its cursor and editor artwork, so its a decent example of how a Pixi project works.** 
+
 To create a new file or folder, **right-click the base folder and choose `New File...`**. A dialog will open asking the user to specify the dimensions of the new file, which consists of specifying each tile's width and height in pixels, and then the number of tiles wide (rows) and tall (columns). 
 
 <img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/9e793d2c-cf09-4ea6-b6b5-2be1e8b3d978">
 
+***
+
 _It is worth noting that the workflow of Pixi is designed to prioritize minimizing the amount of steps and programs it requires to produce, package and get artwork efficiently into a game engine or framework. The packing process will be covered a bit more in depth later, but for now, choose tile sizes that are plenty large for your artwork. Leave ample room around a character, for instance, to allow room for jumping, swinging weapons, etc. This extra blank space will be automatically trimmed when the project is packed._
 
+***
 
+Upon creating a new file, you should now see the `artboard` change to display the canvas with a grid corresponding to the tile widths and heights with a tab showing the file's name. You will also see a new pane open at the bottom.
 
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/dd6e904c-f8c5-4b92-bb06-5f55049d80db">
 
+This new pane is the `flipbook`, which shows a sequential view of the tiles of the file individually. You can scroll right or left to view individual sprites on their own, or select a sprite in the `canvas` to have the `flipbook` automatically scroll to it. In the future when you create a new animation, you can preview and adjust the animation framerate here.
 
+_Tip: The `explorer` pane and the `flipbook` both have grips to change the size of each._
 
+***
 
+If you are following along and have the `pixi/assets/src` folder open, select the `cursors.pixi` file in the `explorer` pane.
 
+Pixi has 2 control schemes. One is for mouse/keyboard, which uses scroll with no modifier key to zoom and middle-mouse button to pan. The other is for trackpads, which uses 2-finger scrolling for panning and (cmd on macOS, super on Linux, and ctrl on Windows) + scrolling to zoom.
 
+The bottom icon on the `sidebar` opens the `settings` pane. In the `Input` tab of the `settings` pane you can easily switch between `mouse` and `trackpad`.
+
+With your preferred input method selected, zoom into the top left corner of the `cursors.zig` file's `canvas`. 
+
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/7277e671-4b5a-46d4-bd1a-db34c847b6b2">
 
 
