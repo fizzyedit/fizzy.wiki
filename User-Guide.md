@@ -9,9 +9,7 @@ Pixi uses [mach-core](https://github.com/hexops/mach-core) and currently [mach-s
 - `sysgpu` resolves a long-standing bug on macOS that reduced stability, and could crash the system.
 - `sysgpu` is owned by hexops and seems to have a tighter scope, not to mention API improvements over time.
 
-However, due to a few developments not aligning, I've delayed merging the changes until it won't break builds on certain systems, which may take some time. This is a headache for anyone trying to contribute, but I just hoped to avoid having the main branch broken for a decent amount of time. 
- 
-**For the time being, all development is taking place on the `sysgpu` branch, which contains the new bindings. As soon as I'm able to merge without breaking anything, these changes will be merged into main.**
+However, due to a few developments not aligning, I've recently merged the change to the new bindings which allows building using `-Duse_sysgpu=true`, but this is currently broken on Windows. If not on macOS, its suggested to build Pixi using Dawn `zig build run`, and on macOS use sysgpu `zig build run -Duse_sysgpu=true`. 
 
 # Getting started
 
@@ -24,7 +22,6 @@ Then clone `pixi` and checkout the `sysgpu` branch:
 ```
 git clone https://github.com/foxnne/pixi.git
 cd pixi
-git checkout sysgpu
 ```
 
 Then you are able to build and run using the following: 
