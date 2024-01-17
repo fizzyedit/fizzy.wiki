@@ -96,5 +96,43 @@ _Tip: Right click activates the `dropper`, which will sample the top-most layer 
 
 <img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/60c34456-8b68-4994-be91-c50feb8c7dc5">
 
+***
+
+Note that once a change is made, the file is marked dirty until it is saved, typical to other drawing programs. `(cmd/super/ctrl) + z` will `undo` the last change, and `(cmd/super/ctrl) + shift + z` will `redo` the previous `undo`. Currently there is no limit to the number of `undo`s a file can have. You can save a file with the hotkey `(cmd/super/ctrl) + s`.
+
+***
+
+_Tip: The hotkeys for the current tools can be seen by hovering over the tool._
+
+Once you've gotten comfortable with using the zoom/pan and tools to draw, select the dropdown under the `Palette` heading in the `tools` explorer pane, and select `resurrect-64.hex`. This is a palette .hex file downloaded from lospec.com, which Pixi can display and use. Once the palette is loaded, simply click a palette button to set the primary color. You can download and install any number of lospec palette .hex files for use across projects.
+
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/438b4acd-d3cf-43a3-8711-6e1cac62f74e">
+
+***
+
+Navigate to the third icon from the top of the sidebar to reveal the `layers` explorer pane. This pane simply lets you create, select, rename, duplicate, delete, or reorder layers within the file, as well as set their individual visibility. This should be familiar to anyone that uses a program that makes use of layers. The layers are stacked from top to bottom, so the bottom-most layer is the layer visible on top in the canvas. Simply click and drag to reorder layers.
+
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/00e638db-6f52-4b81-b5e7-0ccae5e67e24">
+
+***
+
+Now navigate to the `sprites` explorer pane. This is the third icon on the `sidebar` from the top.
+
+Pixi uses the concept of the `origin` to maintain a singular point of reference between multiple sprites, even when packed tightly in an eventual final atlas. 
+
+Press `escape` to select the `pointer` tool, and then select any tile in the canvas. 
+
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/5fc3a858-5802-431d-b0d0-62f1a7a8d99d">
+
+In this pane, you can select multiple tiles. Shift + click to select all tiles between the current selection and the new selection. (cmd/super/ctrl) + click to select or deselect individual tiles. With an active selection, you can drag the `X` and `Y` sliders to set the origin of a tile. 
+
+If you are still within the `cursors.zig` file, selecting any of the existing cursor tiles should display what the `origin` corresponds to, which is the "tip" of the cursor. This means the images can be drawn anywhere within the tile and still display at the correct position later within an engine/framework. Check the origin of both the `pencil` tool cursor and the `bucket` tool cursor to see how each has its own origin. 
+
+_Tip: A great use case for this is a top down game, (my own is [Aftersun](https://github.com/foxnne/aftersun), if you'd like to see a larger project using Pixi) where character origins are important for y-sorting. By being able to easily set all the origins of the artwork while drawing, there is less headache making sure all sprites are drawn from the same position later._
+
+
+
+
+
 
 
