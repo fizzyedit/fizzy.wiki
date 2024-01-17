@@ -1,4 +1,6 @@
-### A note on the current state of Pixi
+
+![Banner](https://github.com/foxnne/pixi/assets/49629865/ed765e12-e9b4-489c-83b8-90f2331dab13)
+## A note on the current state of Pixi
 
 Pixi is still early on, and I am inexperienced in delivering a project, to be quite honest. When Pixi reaches a point where I feel it is stable and has all expected baseline features of a typical editor, I plan on investigating and learning the best way to package and handle updates for users. 
 
