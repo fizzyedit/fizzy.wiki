@@ -86,4 +86,15 @@ With your preferred input method selected, zoom into the top left corner of the 
 
 <img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/7277e671-4b5a-46d4-bd1a-db34c847b6b2">
 
+Now that we have a simple file open and ready, we can open the `tools` pane, which is the second icon from the top on the `sidebar`.
+
+In this pane, we have various tools at the top, the primary and secondary colors/pickers, and then palettes. Hover over the tools or colors for more information as to what they are and how to activate the color picker (right click). 
+
+Select the `pencil` tool and hover over the canvas. You will see a "preview" pixel display at the tip of the cursor. Drawing should be straightforward. 
+
+_Tip: Right click activates the `dropper`, which will sample the top-most layer (and subsequent layers if transparent) and set the primary color to the sampled color. Sampling a layer will automatically switch to that layer. Sampling transparency will automatically switch to the eraser, and sampling color will automatically switch back to the previously used tool._
+
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/60c34456-8b68-4994-be91-c50feb8c7dc5">
+
+
 
