@@ -155,6 +155,36 @@ To edit the animation frames of an animation, select the animation first and the
 
 <img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/78b2319c-e9ac-4505-8277-e29664e21a95">
 
+Now feel free to close the `cursor.pixi` file without saving, unless you have changes to the cursors you wish to apply to Pixi.
+
+Next we will walkthrough the sprite packer.
+
+### Packing
+
+Navigate to the packing pane in the explorer, this is the final option in the sidebar we haven't covered, just above the settings icon.
+
+As long as you have a project folder open, you will have the option to pack the project. When you pack a project, pixi will search through your file tree and find/load all `.pixi` files and pack them together in your final atlas. You can find the options for packing in the explorer, with a combo box to select what files will be packed. The options are either 'Full Project', `Current Open File` (if you have a file open`, and `All Open Files`. 
+
+_Tip: If you ever need to manage several separate atlases, just simply split your project folder into two trees and open one subfolder at a time, so you can simply pack all project files together._
+
+Press `Pack`.
+
+You should now see the following, which will be all of pixi's artwork packed tightly together in an atlas. In the explorer pane now you should be able to see a few details of the final atlas, such as the texture size, and number of sprites and animations.
+
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/6d5c18a7-6b02-4398-aa8c-016036bdf12e">
+
+If you select the `export` button, you will be presented with save dialog. When exporting the atlas, pixi will actually create two individual files: 
+ - The final packed texture
+ - A `.atlas` file which contains JSON output describing the origins, positions, and animations of the final sprites
+
+When choosing a name for the output, leave off the extension as the extensions for the two files will be handled automatically.
+
+### Congratulations!
+
+You just went through all of the steps for creating new files, artwork, animations and the final packing and exporting of the atlas!
+
+
+
 
 
  
