@@ -49,6 +49,8 @@ In the center of the editor is the `artboard`, which contains a menu bar, file t
 
 Users of VSCode should find many similarities between the interface layout and that of VSCode.
 
+### Files
+
 Upon choosing a root folder for a `project`, which can be any folder, the file explorer pane will display the tree of files starting at the root. 
 
 **If you wish to follow along with this guide, click `Open Folder` and navigate to the directory you cloned Pixi and to the following folder: `.../pixi/assets/src`. Pixi uses its own workflow for its cursor and editor artwork, so its a decent example of how a Pixi project works.** 
@@ -83,6 +85,8 @@ With your preferred input method selected, zoom into the top left corner of the 
 
 <img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/7277e671-4b5a-46d4-bd1a-db34c847b6b2">
 
+### Tools
+
 Now that we have a simple file open and ready, we can open the `tools` pane, which is the second icon from the top on the `sidebar`.
 
 In this pane, we have various tools at the top, the primary and secondary colors/pickers, and then palettes. Hover over the tools or colors for more information as to what they are and how to activate the color picker (right click). 
@@ -107,13 +111,17 @@ Once you've gotten comfortable with using the zoom/pan and tools to draw, select
 
 ***
 
+### Layers
+
 Navigate to the third icon from the top of the sidebar to reveal the `layers` explorer pane. This pane simply lets you create, select, rename, duplicate, delete, or reorder layers within the file, as well as set their individual visibility. This should be familiar to anyone that uses a program that makes use of layers. The layers are stacked from top to bottom, so the bottom-most layer is the layer visible on top in the canvas. Simply click and drag to reorder layers.
 
 <img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/00e638db-6f52-4b81-b5e7-0ccae5e67e24">
 
 ***
 
-Now navigate to the `sprites` explorer pane. This is the third icon on the `sidebar` from the top.
+### Sprites
+
+Now navigate to the `sprites` explorer pane. This is the fourth icon on the `sidebar` from the top.
 
 Pixi uses the concept of the `origin` to maintain a singular point of reference between multiple sprites, even when packed tightly in an eventual final atlas. 
 
@@ -123,9 +131,35 @@ Press `escape` to select the `pointer` tool, and then select any tile in the can
 
 In this pane, you can select multiple tiles. Shift + click to select all tiles between the current selection and the new selection. (cmd/super/ctrl) + click to select or deselect individual tiles. With an active selection, you can drag the `X` and `Y` sliders to set the origin of a tile. 
 
-If you are still within the `cursors.zig` file, selecting any of the existing cursor tiles should display what the `origin` corresponds to, which is the "tip" of the cursor. This means the images can be drawn anywhere within the tile and still display at the correct position later within an engine/framework. Check the origin of both the `pencil` tool cursor and the `bucket` tool cursor to see how each has its own origin. 
+If you are still within the `cursors.zig` file, selecting any of the existing cursor tiles should display what the `origin` corresponds to, which is the "tip" of the cursor. This means the images can be drawn anywhere within the tile and still display at the correct position later within an engine/framework. Check the origin of both the `pencil` tool cursor and the `bucket` tool cursor to see how each has its own origin. Editing of the origin can be done using the sliders in the explorer panel.
 
 _Tip: A great use case for this is a top down game, (my own is [Aftersun](https://github.com/foxnne/aftersun), if you'd like to see a larger project using Pixi) where character origins are important for y-sorting. By being able to easily set all the origins of the artwork while drawing, there is less headache making sure all sprites are drawn from the same position later._
+
+### Animations
+
+Navigate to the `animations` explorer pane. This is the fifth icon in the sidebar from the top. 
+
+Here you can manage creating, renaming, or deleting animations. In Pixi, an animation is simply a start index and length of the animation, which outlines the sprites in the animation with begin and end markers. Currently, a sprite can only be part of a single animation.
+
+_Tip: If you need to copy a tile from one place to another, there are two options:_ 
+ - _You can select a sprite with left click using the arrow tool, and then press `(cmd/super/ctrl) + c`. Then select another tile and press either `(cmd/super/ctrl) + v` to paste to the current layer, or `(cmd/super/ctrl) + shift + v` to paste all available layers._
+ - _You can select a sprite then press `(cmd/super/ctrl) + (left arrow/right arrow/up arrow/down arrow)` to copy a sprite over to the next tile._
+
+Try drawing some simple animation frames and then select the animation tool in the explorer pane or press `a`. If you hover over the animation tool, it gives some help text of how to use it. Simply press `(cmd/super/ctrl)` while over your start tile, and drag to the end tile. You should see markers show up to enclose your animation frames and will be met with a popup to name your animation. 
+
+With your new animation created and selected, now press `space` or the play button on the far left of the menu bar above the flip book to play the animation. You also have a slider to adjust the frames per second of the animation.
+
+To edit the animation frames of an animation, select the animation first and then click + drag without `(cmd/super/ctrl)` pressed.
+
+**Note: Creating an animation names the sprites sequentially with the animation name as the prefix. This is handy also for single sprites, as the cursors are. Notice how all the cursors have single frame animations just to handle naming them for easy use later.** 
+
+<img width="1392" alt="image" src="https://github.com/foxnne/pixi/assets/49629865/78b2319c-e9ac-4505-8277-e29664e21a95">
+
+
+
+ 
+
+
 
 
 
