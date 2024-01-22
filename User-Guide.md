@@ -163,7 +163,7 @@ Next we will walkthrough the sprite packer.
 
 Navigate to the packing pane in the explorer, this is the final option in the sidebar we haven't covered, just above the settings icon.
 
-As long as you have a project folder open, you will have the option to pack the project. When you pack a project, pixi will search through your file tree and find/load all `.pixi` files and pack them together in your final atlas. You can find the options for packing in the explorer, with a combo box to select what files will be packed. The options are either 'Full Project', `Current Open File` (if you have a file open`, and `All Open Files`. 
+As long as you have a project folder open, you will have the option to pack the project. When you pack a project, pixi will search through your file tree and find/load all `.pixi` files and pack them together in your final atlas. You can find the options for packing in the explorer, with a combo box to select what files will be packed. The options are either 'Full Project', `Current Open File` (if you have a file open, and `All Open Files`. 
 
 _Tip: If you ever need to manage several separate atlases, just simply split your project folder into two trees and open one subfolder at a time, so you can simply pack all project files together._
 
