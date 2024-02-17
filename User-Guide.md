@@ -15,7 +15,7 @@ However, due to a few developments not aligning, I've recently merged the change
 
 ## Installation and setup
 
-Requirements: `git` and `zig` (Install zig using [zigup](https://github.com/marler8997/zigup) `zigup 0.12.0-dev.1092+68ed78775`)
+Requirements: `git` and `zig` (Install zig using [zigup](https://github.com/marler8997/zigup) `zigup 0.12.0-dev.2063+804cee3b9`)
 
 Then clone `pixi` and checkout the `sysgpu` branch:
 
